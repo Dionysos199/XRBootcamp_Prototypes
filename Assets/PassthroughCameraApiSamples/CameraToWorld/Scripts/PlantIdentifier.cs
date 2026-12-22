@@ -6,7 +6,7 @@ using TMPro;
 
 public class PlantIdentifier : MonoBehaviour
 {
-    private const string APIKEY = "SJWuP5nJYnQA3R08YgB3EiPmFOWkKyQLi0APhBJAG2yTRu57oV";
+    private const string APIKEY = "";
     private const string API_URL = "https://api.plant.id/v3/identification?details=url,common_names";
 
     [SerializeField] private TextMeshProUGUI m_plantIDText;
